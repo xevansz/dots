@@ -47,3 +47,9 @@ name = "toml"
 language-servers = ["taplo"]
 formatter = { command = "taplo", args = ["fmt", "-"] }
 auto-format = true
+
+# JSON
+[[language]]
+name = "json"
+formatter = { command = "npx", args = ["prettier", "--parser", "json"] }
+auto-format = true
