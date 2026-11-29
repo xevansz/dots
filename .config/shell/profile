@@ -17,6 +17,7 @@ export RUSTUP_HOME="$XDG_DATA_HOME"/rustup
 export ANDROID_HOME=$HOME/Android/Sdk
 export vi=vim
 export NVM_DIR="$HOME/.config/nvm"
+export UV_NO_MODIFY_PATH=1
 
 # paths
 export PATH="$HOME/.local/bin:$PATH"

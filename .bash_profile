@@ -8,4 +8,3 @@
 
 # Load cargo env once per login
 [ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
-

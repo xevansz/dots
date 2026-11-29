@@ -1,8 +1,8 @@
 {
   "offloadAdmControls": true,
   "chromiumSwitches": {},
-  "IS_MAXIMIZED": true,
-  "IS_MINIMIZED": false,
+  "IS_MAXIMIZED": false,
+  "IS_MINIMIZED": true,
   "BACKGROUND_COLOR": "#121214",
   "OPEN_ON_STARTUP": false,
   "MINIMIZE_TO_TRAY": false,
@@ -18,5 +18,5 @@
   "DESKTOP_TTI_DNSTCP_WARMUP": true,
   "DESKTOP_TTI_SPLASH_USE_WEBP": true,
   "DESKTOP_TTI_EARLY_UPDATE_CHECK": true,
-  "DESKTOP_TTI_UPDATE_BACKOFF_MAX_MS": 20000
+  "DESKTOP_TTI_UPDATE_BACKOFF_MAX_MS": 30000
 }

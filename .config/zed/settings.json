@@ -7,6 +7,17 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "agent_servers": {
+    "devin": {
+      "type": "registry"
+    },
+    "codex-acp": {
+      "type": "registry"
+    },
+    "cline": {
+      "type": "registry"
+    }
+  },
   "outline_panel": {
     "dock": "right"
   },
@@ -14,6 +25,11 @@
     "dock": "right"
   },
   "agent": {
+    "default_model": {
+      "provider": "ollama",
+      "model": "qwen2.5-coder:7b",
+      "enable_thinking": false
+    },
     "dock": "left",
     "favorite_models": [],
     "model_parameters": []
@@ -76,6 +92,6 @@
   "theme": {
     "mode": "dark",
     "light": "One Light",
-    "dark": "Gruvbox Dark",
+    "dark": "Kanagawa Dragon",
   },
 }
