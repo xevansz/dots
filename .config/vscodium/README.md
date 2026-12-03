@@ -10,6 +10,7 @@ Ported to VS Code by `rivethorn` — this repository contains the VS Code extens
 
 - **Compline** - Dark theme for evening work and contemplation
 - **Lauds** - Light theme for morning clarity and focus
+- One Hunter Theme in marketplace
 
 ## Features
 

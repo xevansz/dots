@@ -38,3 +38,11 @@ export LESSHISTFILE="$XDG_CACHE_HOME/less_history"
 export XCURSOR_PATH=/usr/share/icons:$XDG_DATA_HOME/icons
 export PYTHON_HISTORY="$XDG_DATA_HOME"/python/history
 export PYTHONSTARTUP="$HOME"/python/pythonrc
+
+# fzf theme kepano/flexoki
+ export FZF_DEFAULT_OPTS="
+		--color=fg:#878580,bg:#100F0F,hl:#CECDC3
+		--color=fg+:#878580,bg+:#1C1B1A,hl+:#CECDC3
+		--color=border:#AF3029,header:#CECDC3,gutter:#100F0F
+		--color=spinner:#24837B,info:#24837B,separator:#1C1B1A
+		--color=pointer:#AD8301,marker:#AF3029,prompt:#AD8301"
