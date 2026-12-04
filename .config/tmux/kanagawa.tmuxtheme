@@ -1,0 +1,17 @@
+# NOTE: you can use vars with $<var> and ${<var>} as long as the str is double quoted: ""
+# WARNING: hex colors can't contain capital letters
+
+# --> Kanagawa
+thm_bg="terminal"
+thm_fg="terminal"
+thm_cyan="cyan"
+thm_black="black"
+thm_gray="default"
+thm_magenta="magenta"
+thm_pink="pink"
+thm_red="red"
+thm_green="green"
+thm_yellow="yellow"
+thm_blue="blue"
+thm_orange="orange"
+thm_altblack="black"
