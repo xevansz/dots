@@ -1,0 +1,42 @@
+# aguile — Helix theme
+# Palette: blend of Alabaster Dark (Nikita Prokopov) + Kanagawa (Tommaso Laurenzi)
+# Author: xevansz (Matthew)
+# Companion to the aguile Kitty theme (Alabaster Kanagawa)
+
+inherits = "kanagawa"
+
+"ui.background" = { bg = "none" }
+"ui.bufferline.active" = { fg = "tab_active_fg", bg = "tab_active_bg" }
+"ui.bufferline.background" = { bg = "tab_inactive_bg" }
+"ui.bufferline" = { fg = "tab_inactive_fg", bg = "tab_inactive_bg" }
+"ui.cursorcolumn.primary" = { bg = "bg_highlight" }
+"ui.cursorline.primary" = { bg = "bg_highlight" }
+"ui.gutter" = { fg = "panel_bg", bg = "panel_bg" }
+"ui.help" = { fg = "fg", bg = "panel_bg" }
+"ui.linenr.selected" = { fg = "fg", modifiers = ["bold"] }
+"ui.linenr" = { fg = "gray", bg = "panel_bg" }
+"ui.menu.scroll" = { fg = "fg", bg = "bg_highlight" }
+"ui.menu.selected" = { fg = "fg", bg = "menu_sel_bg", modifiers = ["bold"] }
+"ui.menu" = { fg = "gray", bg = "panel_bg" }
+"ui.popup" = { fg = "fg", bg = "panel_bg" }
+"ui.statusline.inactive" = { fg = "gray", bg = "panel_bg" }
+"ui.statusline" = { fg = "fg", bg = "panel_bg" }
+"ui.text.focus" = { fg = "fg", bg = "bg_highlight", modifiers = ["bold"] }
+"ui.text" = "fg"
+"ui.virtual.jump-label" = { fg = "red" }
+"ui.virtual.ruler" = { bg = "bg_highlight" }
+"ui.window" = { fg = "border_dim" }
+
+[palette]
+fg              = "#cecece"   
+bg              = "#0D111A"   
+gray            = "#777777"   # color8 / bright black — dim text (linenr, inactive statusline)
+red             = "#c4746e"   # color1 — jump-label accent
+tab_active_fg   = "#cecece"   
+tab_active_bg   = "#0e1415"   
+tab_inactive_fg = "#b8b8b8"   
+tab_inactive_bg = "#323738"   
+panel_bg        = "#323738"   
+bg_highlight    = "#293334"   # selection_background — cursorline/cursorcolumn/ruler/focus highlight
+menu_sel_bg     = "#454a4a"   
+border_dim      = "#0D111A"   # background — used for ui.window (was near-black dragonBlack1)

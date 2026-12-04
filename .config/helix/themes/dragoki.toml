@@ -1,0 +1,28 @@
+"ui.background" = { bg = "#16140F" }
+"ui.text" = "#C8C3BC"
+"ui.cursor" = { fg = "#16140F", bg = "#C8C3BC" }
+"ui.selection" = { bg = "#403E3C" }
+"ui.linenr" = "#55504A"
+"ui.linenr.selected" = "#ABA696"
+"ui.statusline" = { fg = "#ABA696", bg = "#282420" }
+"ui.popup" = { bg = "#1C1B1A" }
+"ui.menu.selected" = { fg = "#16140F", bg = "#8BA4B0" }
+
+"error" = "#C4746E"
+"warning" = "#C4B28A"
+"info" = "#8BA4B0"
+"hint" = "#8EA4A2"
+
+"string" = "#87997D"
+"comment" = { fg = "#6F6A62", modifiers = ["italic"] }
+"function" = "#8BA4B0"
+"keyword" = "#A292A3"
+"constant" = "#C4B28A"
+"variable" = "#C8C3BC"
+"variable.builtin" = "#A292A3"
+"type" = "#8BA4B0"
+"punctuation" = "#6F6A62"
+"markup.heading" = { fg = "#8BA4B0", modifiers = ["bold"] }
+"markup.link.url" = { fg = "#8BA4B0", modifiers = ["underlined"] }
+"diff.plus" = "#87997D"
+"diff.minus" = "#C4746E"
